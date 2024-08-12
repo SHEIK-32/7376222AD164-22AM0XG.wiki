@@ -11,6 +11,17 @@ Step:3 Docker CLI Commands
 ![Screenshot 2024-08-12 121359](https://github.com/user-attachments/assets/1b1e221e-a0b6-422c-a1a4-33f98eaf25d8)
 ![Screenshot 2024-08-12 122449](https://github.com/user-attachments/assets/24a2f2cc-c082-43a8-8060-4b1a7b1f172a)
 ![Screenshot 2024-08-12 123645](https://github.com/user-attachments/assets/f1537e1c-2279-4209-9ed1-bdb7a48e774b)
+![Screenshot 2024-08-12 122449](https://github.com/user-attachments/assets/e6faf670-4533-4c3c-b937-9fd1f098b097)
+![Screenshot 2024-08-12 144646](https://github.com/user-attachments/assets/8f3ffb55-ead4-4443-a47a-8e8f9a1f7d13)
+![Screenshot 2024-08-12 144714](https://github.com/user-attachments/assets/57514f39-d635-48ba-9bd8-358b61ca20a4)
+![Screenshot 2024-08-12 145124](https://github.com/user-attachments/assets/ae797a85-aa36-4207-97af-327316165d57)
+#**Implementing flask app**<br>
+![Screenshot 2024-08-12 155255](https://github.com/user-attachments/assets/194ebe61-b685-4a75-982a-536d248b297a)
+#**Implementing dockerfile**<br>
+<img width="834" alt="image" src="https://github.com/user-attachments/assets/39d55ede-e163-478a-a1e2-ec893db790de">
+#**Post Mapping docker container to Browser**<br>
+![Screenshot 2024-08-12 164318](https://github.com/user-attachments/assets/7cf40b73-aef2-48e3-a6fb-5af7b939c9ca)
+ 
 
 
 
