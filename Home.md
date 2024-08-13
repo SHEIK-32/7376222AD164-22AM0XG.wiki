@@ -27,6 +27,8 @@ Step:3 Docker CLI Commands
 ![Screenshot 2024-08-13 093647](https://github.com/user-attachments/assets/61442abf-e92b-4594-a5e2-9b9882406dd2)
 ![Screenshot 2024-08-13 094717](https://github.com/user-attachments/assets/394b64e9-da67-4a37-b663-9b324cfdac24)
 ![Screenshot 2024-08-13 094731](https://github.com/user-attachments/assets/07275bc1-940e-4bfc-b99f-1a72ffdb556e)
+![Screenshot 2024-08-13 094745](https://github.com/user-attachments/assets/832c0e0c-5ed0-43a5-9c18-e0813a93e457)
+
 
  
 
