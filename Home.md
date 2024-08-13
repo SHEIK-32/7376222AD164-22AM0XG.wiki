@@ -21,6 +21,13 @@ Step:3 Docker CLI Commands
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/39d55ede-e163-478a-a1e2-ec893db790de">
 #**Post Mapping docker container to Browser**<br>
 ![Screenshot 2024-08-12 164318](https://github.com/user-attachments/assets/7cf40b73-aef2-48e3-a6fb-5af7b939c9ca)
+# DOCKER  cli commands
+![Screenshot 2024-08-13 093603](https://github.com/user-attachments/assets/9cc86629-3f56-4bfd-92ce-ede4fdb720b3)
+![Screenshot 2024-08-13 093631](https://github.com/user-attachments/assets/0646a304-1ab1-4467-883e-9688c590a77b)
+![Screenshot 2024-08-13 093647](https://github.com/user-attachments/assets/61442abf-e92b-4594-a5e2-9b9882406dd2)
+![Screenshot 2024-08-13 094717](https://github.com/user-attachments/assets/394b64e9-da67-4a37-b663-9b324cfdac24)
+![Screenshot 2024-08-13 094731](https://github.com/user-attachments/assets/07275bc1-940e-4bfc-b99f-1a72ffdb556e)
+
  
 
 
