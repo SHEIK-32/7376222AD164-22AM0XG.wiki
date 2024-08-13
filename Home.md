@@ -34,6 +34,11 @@ Step:3 Docker CLI Commands
 ![Screenshot 2024-08-13 105057](https://github.com/user-attachments/assets/e16c775a-7810-483c-8081-3d7f5c24ee33)
 ![Screenshot 2024-08-13 105111](https://github.com/user-attachments/assets/96c3c669-051c-4e10-9229-84cf5ae585fa)
 ![Screenshot 2024-08-13 105131](https://github.com/user-attachments/assets/084a60f0-aa1d-42e0-9c80-eb5a6b822acf)
+# deploying ml project in docker
+![Screenshot 2024-08-13 211541](https://github.com/user-attachments/assets/c6cd5bc8-b9f5-4f04-b689-b74eba0cc103)
+![Screenshot 2024-08-13 211603](https://github.com/user-attachments/assets/2e85600b-f109-4778-b866-f974460b038d)
+![Screenshot 2024-08-13 211635](https://github.com/user-attachments/assets/8e744a9d-352f-4d9e-8322-912dffeee924)
+
 
 
 
