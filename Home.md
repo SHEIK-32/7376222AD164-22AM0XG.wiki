@@ -28,6 +28,10 @@ Step:3 Docker CLI Commands
 ![Screenshot 2024-08-13 094717](https://github.com/user-attachments/assets/394b64e9-da67-4a37-b663-9b324cfdac24)
 ![Screenshot 2024-08-13 094731](https://github.com/user-attachments/assets/07275bc1-940e-4bfc-b99f-1a72ffdb556e)
 ![Screenshot 2024-08-13 094745](https://github.com/user-attachments/assets/832c0e0c-5ed0-43a5-9c18-e0813a93e457)
+# Accessing lochan's container
+![Screenshot 2024-08-13 101707](https://github.com/user-attachments/assets/06a1644e-5a6f-4baa-92d8-b6329ced2155)
+![Screenshot 2024-08-13 101933](https://github.com/user-attachments/assets/e7834814-f3c9-491a-bf13-77ad15b818db)
+
 
 
  
